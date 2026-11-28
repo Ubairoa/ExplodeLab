@@ -1,0 +1,19 @@
+{
+  "name": "ExplodeLab — Functional Athletic Performance",
+  "short_name": "ExplodeLab",
+  "description": "Pliometría, aceleración, agilidad y potencia específica para deportistas.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07090D",
+  "theme_color": "#07090D",
+  "categories": ["sports", "fitness", "health"],
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
